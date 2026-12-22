@@ -320,3 +320,12 @@ html {
     }
 }
 
+
+/* Additional desktop hero spacing */
+
+@media screen and (min-width: 737px) {
+    #banner {
+        padding-bottom: 170px;
+    }
+}
+
