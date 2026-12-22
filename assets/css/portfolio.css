@@ -1,0 +1,259 @@
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 4em;
+}
+
+.hero-identity {
+    display: flex;
+    align-items: center;
+    gap: 1.5em;
+    margin-bottom: 2.5em;
+}
+
+.profile-photo {
+    display: block;
+    width: 130px;
+    height: 130px;
+    flex-shrink: 0;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.hero-information {
+    min-width: 0;
+}
+
+#banner .hero-information h2 {
+    margin-bottom: 0.4em;
+    padding-bottom: 0.4em;
+}
+
+#banner .professional-title {
+    font-size: 1.1em;
+    margin: 0.4em 0;
+    font-weight: 400;
+}
+
+#banner .career-interests {
+    font-size: 0.8em;
+    margin-bottom: 0.75em;
+}
+
+#banner .social-icons {
+    margin-bottom: 0;
+}
+
+.social-icons a {
+    font-size: 1.3em;
+}
+
+.hero-description p {
+    line-height: 2;
+}
+
+.organization-logo {
+    background: #fff;
+    aspect-ratio: 1;
+}
+
+.organization-logo img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+.timeline {
+    opacity: 0.85;
+}
+
+.projects-section {
+    background-color: #303545;
+}
+
+.features article {
+    display: flex;
+    flex-direction: column;
+}
+
+.features article .image img {
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+}
+
+.features article h4 {
+    font-size: 0.8em;
+    line-height: 1.7;
+}
+
+.features article details {
+    margin-top: auto;
+}
+
+.features article summary {
+    list-style: none;
+    cursor: pointer;
+    font-size: 0.8em;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+}
+
+.features article summary::-webkit-details-marker {
+    display: none;
+}
+
+.features article summary::before {
+    content: '\203A';
+    display: inline-grid;
+    place-items: center;
+    width: 2.25em;
+    height: 2.25em;
+    border: 1px solid rgba(255, 255, 255, 0.25);
+    border-radius: 50%;
+    margin-right: 0.85em;
+    font-size: 1.2em;
+}
+
+.features article details[open] summary::before {
+    transform: rotate(90deg);
+}
+
+.features article details p {
+    margin-top: 1em;
+}
+
+.skills-section {
+    background-color: #303545;
+}
+
+.skill-row {
+    padding: 1.65em 0;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.16);
+    display: flex;
+    align-items: center;
+    gap: 0.65em;
+    flex-wrap: wrap;
+}
+
+.skill-row h3 {
+    margin: 0 0.5em 0 0;
+    font-size: 0.9em;
+}
+
+.skill-row span {
+    background-color: #526d91;
+    color: #fff;
+    border-radius: 2em;
+    padding: 0.45em 1.1em;
+    font-size: 0.8em;
+}
+
+#footer .inner .contact {
+    width: 100%;
+    margin: 0 0 3em;
+}
+
+#footer .inner .contact li {
+    margin-bottom: 1.3em;
+}
+
+@media screen and (max-width: 736px) {
+    .hero-identity {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 1em;
+    }
+
+    .profile-photo {
+        width: 100px;
+        height: 100px;
+    }
+
+    .skill-row h3 {
+        flex-basis: 100%;
+        margin-bottom: 0.5em;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
+    }
+}
+
+.organization-logo {
+    overflow: hidden;
+    border-radius: 50%;
+}
+
+.organization-logo img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    padding: 12%;
+    background-color: #fff;
+}
+
+
+/* Independent section headings */
+
+.portfolio-section-heading {
+    position: relative;
+    background: #303545;
+    padding: 4em 0 8em;
+}
+
+.portfolio-section-heading > .inner {
+    width: 55em;
+    max-width: calc(100% - 4em);
+    margin: 0 auto;
+}
+
+.portfolio-section-heading h2 {
+    margin-bottom: 0;
+}
+
+#experience-details,
+#education-details {
+    margin-top: 0;
+}
+
+#experience-details .content p {
+    line-height: 1.9;
+}
+
+#education-details .content p {
+    margin-bottom: 1.5em;
+}
+
+@media screen and (max-width: 736px) {
+    .portfolio-section-heading {
+        padding: 2em 0 4em;
+    }
+
+    .portfolio-section-heading > .inner {
+        max-width: calc(100% - 3em);
+    }
+}
+
+
+/* CertiFlow image alignment */
+
+.features article .image img[src="images/certiflow.png"] {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: contain;
+    object-position: center;
+    padding: 8%;
+    background-color: #060b1c;
+}
+
+
+.features article .project-link {
+    margin-top: auto;
+    margin-bottom: 0;
+    padding-top: 1em;
+    align-self: flex-start;
+}
+

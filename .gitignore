@@ -1,0 +1,38 @@
+# Environment variables
+.env
+.env.*
+*.env
+
+# Credentials and private keys
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+credentials.json
+secrets.json
+secrets/
+private/
+
+# Local configuration
+.vscode/
+.idea/
+
+# Temporary files
+*.log
+*.tmp
+*.bak
+*.swp
+*~
+.DS_Store
+Thumbs.db
+__pycache__/
+
+# Dependencies
+node_modules/
+
+# Private documents
+*.pdf
+*.docx
+*.xlsx
+*.csv
